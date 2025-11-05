@@ -1,0 +1,5 @@
+{
+  "name": "Epson Print Cost Calculator",
+  "description": "An application to calculate the printing costs for an Epson SC P-9500 printer. Users can upload images (JPG, TIFF, PDF), specify print parameters, and receive a detailed cost breakdown including ink, paper, and maintenance. An admin panel allows for updating pricing and consumption factors.",
+  "requestFramePermissions": []
+}
